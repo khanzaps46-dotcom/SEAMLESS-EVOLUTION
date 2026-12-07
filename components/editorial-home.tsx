@@ -12,8 +12,9 @@ const stories = [
     category: "MATERIAL STUDY",
     title: "Sebuah gagasan, banyak kemungkinan.",
     description: "Eksperimen kecil yang membuka jalan bagi bentuk dan fungsi baru.",
-    image: "/assets/story-material-study.jpeg",
+    image: "/assets/story-material-study.jpg",
     alt: "Gulungan filamen merah, putih, dan hijau",
+    href: "/3d-printing",
     className: "story-tile story-tile--wide",
   },
   {
@@ -21,8 +22,9 @@ const stories = [
     category: "OBJECTS",
     title: "Keberanian untuk memulai.",
     description: "Wujudkan produk impianmu.",
-    image: "/assets/story-objects.jpeg",
-    alt: "Nozzle printer 3D sedang membentuk vas beralur",
+    image: "/assets/story-made-to-grow.png",
+    alt: "Vas beralur hasil cetak 3D",
+    href: "/create",
     className: "story-tile story-tile--narrow",
   },
   {
@@ -30,8 +32,9 @@ const stories = [
     category: "MADE TO GROW",
     title: "Ruang untuk berkembang.",
     description: "Membangun produk, keterampilan, dan kemungkinan bersama.",
-    image: "/assets/story-made-to-grow.jpeg",
-    alt: "Tampilan model 3D pada layar printer Bambu Lab",
+    image: "/assets/story-made-to-grow.jpg",
+    alt: "Layar printer 3D menampilkan proses pencetakan",
+    href: "/opportunities",
     className: "story-tile story-tile--offset",
   },
 ];
@@ -137,7 +140,9 @@ export default function EditorialHome() {
                 <Image src={story.image} alt={story.alt} fill sizes="(max-width: 760px) 100vw, 50vw" data-editorial-parallax />
                 <figcaption>{story.number} / {story.category}</figcaption>
               </figure>
-              <div className="tile-copy"><h3>{story.title}</h3><p>{story.description}</p></div>
+              <a className="story-tile-link" href={story.href} aria-label={`Baca ${story.title}`}>
+                <div className="tile-copy"><h3>{story.title}</h3><p>{story.description}</p></div>
+              </a>
             </article>
           ))}
         </div>
