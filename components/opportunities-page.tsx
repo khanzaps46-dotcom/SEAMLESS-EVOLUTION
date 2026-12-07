@@ -72,9 +72,12 @@ export default function OpportunitiesPage() {
               <h2 id="opportunity-dialog-title">{activeOpportunity.title}</h2>
               <p>{activeOpportunity.text}</p>
               {activeOpportunity.source && (
-                <a className="text-link" href={activeOpportunity.source} target="_blank" rel="noreferrer">
-                  elsstudio.id <ArrowIcon />
-                </a>
+                <>
+                  <p className="opportunity-source-note">Contoh case studies dapat dilihat dari salah satu usaha 3D Printing dari elsstudio</p>
+                  <a className="text-link" href={activeOpportunity.source} target="_blank" rel="noreferrer">
+                    elsstudio.id <ArrowIcon />
+                  </a>
+                </>
               )}
             </div>
           </div>
