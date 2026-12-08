@@ -641,9 +641,9 @@ a { color: inherit; }
   .opportunities-page .opportunities-cta h2 { width: 100%; margin-inline: auto; }
   .opportunities-page .opportunities-cta .content-page-cta { margin: 0 auto; }
   .opportunities-page .opportunity-dialog {
-    width: min(760px, calc(100vw - 32px));
+    width: min(680px, calc(100vw - 56px));
     height: auto;
-    max-height: calc(100svh - 32px);
+    max-height: calc(100svh - 96px);
   }
   .opportunities-page .opportunity-dialog-content { grid-template-columns: minmax(0, 1fr); }
   .opportunities-page .opportunity-dialog-image { width: min(100%, 640px); aspect-ratio: 1.5; margin-inline: auto; }
