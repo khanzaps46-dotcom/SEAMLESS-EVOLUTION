@@ -646,7 +646,7 @@ a { color: inherit; }
     max-height: calc(100svh - 96px);
   }
   .opportunities-page .opportunity-dialog-content { grid-template-columns: minmax(0, 1fr); }
-  .opportunities-page .opportunity-dialog-image { width: min(100%, 640px); aspect-ratio: 1.5; margin-inline: auto; }
+  .opportunities-page .opportunity-dialog-image { width: 100%; height: auto; aspect-ratio: 1.5; margin: 0; }
   .opportunities-page .opportunity-dialog-copy {
     align-items: center;
     padding: clamp(22px, 4vw, 36px);
